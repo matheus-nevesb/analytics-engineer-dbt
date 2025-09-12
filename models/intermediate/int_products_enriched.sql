@@ -4,7 +4,7 @@ with
         select*
         from {{ ref('stg_erp_products') }}
     )
-    , products as(
+    , suppliers as(
         select*
         from {{ ref('stg_erp_suppliers') }}
     )
