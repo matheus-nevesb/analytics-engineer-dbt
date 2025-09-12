@@ -2,7 +2,7 @@ with
 
 source as (
 
-    select * from {{ source('erp', 'category') }}
+    select * from {{ source('erp', 'categories') }}
 
 ),
 
